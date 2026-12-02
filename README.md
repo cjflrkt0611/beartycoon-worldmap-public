@@ -13,8 +13,9 @@ SHA256: `ddc58daf24e76330ddafce998a4cf9720bc11804470a8bae6b29668a6dc340d7`
 3. `server.properties`를 다음처럼 고칩니다.
    ```
    level-name=BearTycoon_W07_Worldmap
-   gamemode=creative          # 맵 작업용이면 권장
+   gamemode=creative
    ```
+   (`gamemode=creative`는 맵 작업용일 때 권장. 줄 끝에 주석을 붙이면 값으로 읽히니 붙이지 마세요.)
 4. 서버를 켭니다. 로그에 `Preparing level "BearTycoon_W07_Worldmap"`가 찍히고 바로 `Done`이 나오면 정상입니다.
    - 아래 경고 3줄은 원래 만든 PC의 모드 흔적입니다. 무시해도 됩니다.
      ```
