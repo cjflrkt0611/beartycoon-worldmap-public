@@ -3,9 +3,9 @@
 마인크래프트 **Java 26.2**용 6000×6000 판타지 월드맵입니다. 팀 로컬 개발 서버에 넣어 쓰는 작업본입니다.
 
 ## 받기
-[Releases](../../releases/latest)에서 최신 zip을 받습니다. 2026-12-02 판은 `BearTycoon_W07_Worldmap_20261202.zip`(약 272MB)입니다.
+[Releases](../../releases/latest)에서 최신 zip을 받습니다. 2026-12-04 판은 `BearTycoon_W07_Worldmap_20261204.zip`(약 282MB)입니다. 예전 판을 쓰고 있었다면 옛 세계 폴더를 백업한 뒤 지우고 새 폴더로 바꿉니다(덮어쓰기로 섞지 않음).
 
-SHA256: `ddc58daf24e76330ddafce998a4cf9720bc11804470a8bae6b29668a6dc340d7`
+SHA256: `739f49f393daad6afefba0e62538276de67ea728500cb986e05d4fb81f5c6454`
 
 ## 서버에 설치 (권장)
 1. **서버를 끕니다.** 기존 세계 폴더(기본 이름 `world`)는 따로 복사해 백업합니다.
@@ -17,11 +17,9 @@ SHA256: `ddc58daf24e76330ddafce998a4cf9720bc11804470a8bae6b29668a6dc340d7`
    ```
    (`gamemode=creative`는 맵 작업용일 때 권장. 줄 끝에 주석을 붙이면 값으로 읽히니 붙이지 마세요.)
 4. 서버를 켭니다. 로그에 `Preparing level "BearTycoon_W07_Worldmap"`가 찍히고 바로 `Done`이 나오면 정상입니다.
-   - 아래 경고 3줄은 원래 만든 PC의 모드 흔적입니다. 무시해도 됩니다.
+   - 아래 경고 1줄은 원래 만든 PC의 모드 흔적입니다. 무시해도 됩니다.
      ```
-     Missing data pack essential_commands
      Missing data pack fabric-convention-tags-v2
-     Missing data pack server_translations_api
      ```
    - `/datapack list enabled`를 치면 `twilight_autumn`, `beartycoon_boundary`, `bt_place` 세 개가 보여야 합니다.
 5. 처음 들어가면 맵 정보가 바뀌지 않도록 OP가 `/gamemode creative`로 바꿔 작업합니다.
@@ -36,7 +34,7 @@ SHA256: `ddc58daf24e76330ddafce998a4cf9720bc11804470a8bae6b29668a6dc340d7`
 `BearTycoon_W07_Worldmap` 폴더를 `%APPDATA%\.minecraft\saves\`에 넣습니다. Mac은 `~/Library/Application Support/minecraft/saves/`입니다. 26.2 싱글플레이 목록에서 **"W07 건축배치 (작업용)"**을 엽니다.
 
 ## 들어 있는 것
-- **지역:** 로비 마을, 엘프 숲(고목), 화산 폐마을, 바다 네 섬, 바람 고원(폭포 동굴), 사막, 늪, 툰드라 설산, 황혼의 숲, 그리고 지역 사이 접경 지형.
+- **지역:** 로비 마을, 엘프 숲(고목), 화산 폐마을, 바다 네 섬, 바람 고원(폭포 동굴), 사막(큰 피라미드 던전), 늪, 툰드라 설산, 황혼의 숲, 평야 성터, 그리고 지역 사이 접경 지형.
 - **데이터팩(세계 폴더 안 `datapacks/`에 이미 들어 있음):**
   - `bt_place`: 게임 안 건축물 설치 도구입니다. 치트 권한 없이 `/trigger`로 동작합니다.
     - **G 키**(조작 설정의 '빠른 동작'), 또는 ESC 화면의 **[건축물 설치]** 버튼으로 엽니다.
@@ -45,7 +43,13 @@ SHA256: `ddc58daf24e76330ddafce998a4cf9720bc11804470a8bae6b29668a6dc340d7`
   - `twilight_autumn`: 황혼의 숲 단풍 바이옴입니다.
   - `beartycoon_boundary`: 맵 경계입니다.
 
+## 2026-12-04 판에서 바뀐 것
+- 로비 마을 조경: 중앙으로 모이는 길, 나무, 우물 밑 동굴 입구 3곳과 큰 동굴 방, 시작 지점 이동(`/tp @s 3082 170 3219`).
+- 평야 성터(허물어진 본성)와 한 바퀴 이어진 해자(`/tp @s 3235 87 2452`).
+- 사막 큰 피라미드 던전 내부(`/tp @s 4968 67 3660`), 작은 피라미드는 모래 언덕으로.
+- 설치 도구(bt_place) 건물 설계도 추가.
+
 ## 알아 둘 것
 - 아직 작업 중인 판입니다. 길·다리, 나무, 강·해안은 뒤 단계에서 바뀝니다.
-- 지금 맵에는 일반 나무와 흙길이 없습니다. 건축 배치 작업을 위해 걷어 낸 상태이고, 큰 고목은 남아 있습니다.
+- 로비 밖에는 일반 나무와 흙길이 없습니다. 건축 배치 작업을 위해 걷어 낸 상태이고, 큰 고목은 남아 있습니다.
 - 사용 조건은 제작자에게 문의해 주세요. 별도 라이선스를 정하지 않았습니다.
